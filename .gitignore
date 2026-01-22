@@ -1,0 +1,83 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+audioenv/
+venv/
+.env/
+.venv/
+
+# ==============================
+# macOS
+# ==============================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# ==============================
+# IDEs / Editors
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# Audio processing outputs
+# ==============================
+demucs_out/
+tmp/
+
+# Generated audio files
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+
+# ==============================
+# Logs & runtime files
+# ==============================
+*.log
+*.pid
+
+# ==============================
+# Model caches (Demucs / Torch)
+# ==============================
+.cache/
+torch_cache/
+torchhub/
+**/.cache/
+
+# ==============================
+# FFmpeg temp files
+# ==============================
+ffmpeg2pass-*.log
+
+# ==============================
+# OS / External drives artifacts
+# ==============================
+.Trashes
+.Spotlight-V100
+.fseventsd
+
+# ==============================
+# Security
+# ==============================
+*.key
+*.pem
+*.crt
+.env.local
+.env.production
+
